@@ -12,7 +12,7 @@ import streamlit as st
 
 import strategy as S
 
-GITHUB_URL = 'https://github.com/<your-user>/compass-fund-app'   # <-- replace after creating the repo
+GITHUB_URL = 'https://github.com/madalenargomes/compass-fund-app'   
 
 # ---------------- page and chart style ----------------
 st.set_page_config(page_title='Compass Fund – Backtest explorer', page_icon='🧭', layout='wide')
