@@ -1,8 +1,8 @@
-# Compass Quantamental Global Equities Fund — Backtest explorer
+# Compass Quantamental Global Equities Fund - Backtest explorer
 
 Interactive Streamlit app for the **2270 Financial Modeling group assignment (Moodle group CS)**.
 
-**Live app:** https://<your-app-name>.streamlit.app  ← *replace after deploying*
+**Live app:** https://<madalenargomes>.streamlit.app
 
 The app backtests the strategy described in our investor prospectus: a long-only portfolio of the 31 stocks held by the Nova Investment Club (Undergraduate Division, Q3 2026 report). Each month the stocks are weighted with a **Parametric Portfolio Policy** (Brandt, Santa-Clara & Valkanov, 2009). The policy tilts the equal-weighted portfolio towards three characteristics: momentum, volatility and long-term reversal. The tilts θ are re-estimated every January using only data available up to the previous December.
 
@@ -37,7 +37,7 @@ Note: Yahoo recalculates dividend-adjusted prices over time, so a later download
 ## Run locally
 
 ```bash
-git clone https://github.com/<your-user>/compass-fund-app.git
+git clone https://github.com/madalenargomes/compass-fund-app.git
 cd compass-fund-app
 pip install -r requirements.txt
 streamlit run app.py
