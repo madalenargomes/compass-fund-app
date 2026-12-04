@@ -116,7 +116,7 @@ perf.loc['Average annual turnover'] = [12 * turn[c]['turnover'].iloc[1:].mean() 
 if is_base:
     st.success('You are looking at the **prospectus base case**. These numbers match the prospectus and the notebook.')
 else:
-    st.info('You are looking at **your scenario**. The small grey numbers show the difference from the prospectus '
+    st.info('You are looking at **your scenario**. The small numbers under each measure show the difference from the prospectus '
             'base case (γ = 3, 0.5% cost, |θ| ≤ 1, 10% cap).')
 
 p, pb = perf[FUND], perf[BASE] if not is_base else perf[FUND]
