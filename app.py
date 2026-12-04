@@ -223,6 +223,6 @@ st.divider()
 st.caption(
     f'Data: {source}. Prices adjusted for splits and dividends, converted to EUR at month-end exchange rates. '
     f'Sample: monthly returns Feb 2020 – Sep 2026 (80 months). Calculations identical to the group notebook '
-    f'(Compass_Fund_Backtest_v3.ipynb); source code: {GITHUB_URL}.  \n'
+    f'(GroupCS_Notebook.ipynb); source code: {GITHUB_URL}.  \n'
     '2270 Financial Modeling – Group CS. Educational project: past performance is not a reliable '
     'indicator of future results, and nothing here is investment advice.')
